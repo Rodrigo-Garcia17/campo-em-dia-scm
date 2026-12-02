@@ -1,8 +1,8 @@
-\# Requisitos do registro de atividades
+# Requisitos do registro de atividades
 
 
 
-\## Finalidade
+## Finalidade
 
 
 
@@ -10,23 +10,23 @@ Permitir que a equipe de operações identifique qual serviço ficou pendente, e
 
 
 
-\## Campos obrigatórios
+## Campos obrigatórios
 
 
 
-\- Talhão.
+- Talhão.
 
-\- Atividade.
+- Atividade.
 
-\- Data.
+- Data.
 
-\- Responsável.
+- Responsável.
 
-\- Situação: Pendente ou Concluída.
+- Situação: Pendente ou Concluída.
 
 
 
-\## Campo opcional
+## Campo opcional
 
 
 
@@ -34,7 +34,7 @@ Observação: informação complementar para explicar uma pendência.
 
 
 
-\## Exemplo fictício
+## Exemplo fictício
 
 
 
@@ -52,7 +52,7 @@ Observação: A chuva interrompeu o acesso ao talhão.
 
 
 
-\## Critérios de aceitação
+## Critérios de aceitação
 
 
 
@@ -68,7 +68,7 @@ Observação: A chuva interrompeu o acesso ao talhão.
 
 
 
-\## Impacto da alteração
+## Impacto da alteração
 
 
 
@@ -80,7 +80,7 @@ Na rotina da fazenda, a observação pode explicar por que uma inspeção não t
 
 
 
-\## Limite desta documentação
+## Limite desta documentação
 
 
 

@@ -1,8 +1,8 @@
-\# Verificação dos artefatos
+# Verificação dos artefatos
 
 
 
-\## Verificações da prática de configuração
+## Verificações da prática de configuração
 
 
 
@@ -28,11 +28,11 @@ Os resultados dessas verificações serão registrados no relatório com as evid
 
 
 
-\## Testes planejados para o aplicativo
+## Testes planejados para o aplicativo
 
 
 
-\### Caso 1 — Observação preenchida
+### Caso 1 — Observação preenchida
 
 
 
@@ -52,7 +52,7 @@ Resultado observado: não disponível; teste não executado. O aplicativo não f
 
 
 
-\### Caso 2 — Observação vazia
+### Caso 2 — Observação vazia
 
 
 
@@ -72,7 +72,7 @@ Resultado observado: não disponível; teste não executado. O aplicativo não f
 
 
 
-\### Caso 3 — Talhão ausente
+### Caso 3 — Talhão ausente
 
 
 
@@ -92,7 +92,7 @@ Resultado observado: não disponível; teste não executado. O aplicativo não f
 
 
 
-\### Caso 4 — Consulta por situação
+### Caso 4 — Consulta por situação
 
 
 
@@ -112,7 +112,7 @@ Resultado observado: não disponível; teste não executado. O aplicativo não f
 
 
 
-\## Colaboração e controle das mudanças
+## Colaboração e controle das mudanças
 
 
 
@@ -124,7 +124,7 @@ Para reduzir esse risco, a equipe deve consultar a versão compartilhada, discut
 
 
 
-\## Limite do controle de versão
+## Limite do controle de versão
 
 
 
