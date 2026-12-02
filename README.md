@@ -1,8 +1,8 @@
-\# Campo em Dia
+# Campo em Dia
 
 
 
-\## Objetivo
+## Objetivo
 
 
 
@@ -14,7 +14,7 @@ Neste repositório, vou controlar as versões dos documentos do projeto. A prát
 
 
 
-\## Responsável
+## Responsável
 
 
 
@@ -22,7 +22,7 @@ Rodrigo Garcia Da Silva.
 
 
 
-\## Alteração desta versão
+## Alteração desta versão
 
 
 
@@ -34,17 +34,17 @@ A observação pode ajudar a equipe de operações a entender por que um serviç
 
 
 
-\## Artefatos previstos
+## Artefatos previstos
 
 
 
-\- requisitos.md: regras do registro e comportamento esperado.
+- requisitos.md: regras do registro e comportamento esperado.
 
-\- verificacao.md: verificações da atualização do repositório e casos de teste planejados para o aplicativo.
+- verificacao.md: verificações da atualização do repositório e casos de teste planejados para o aplicativo.
 
 
 
-\## Situação
+## Situação
 
 
 
